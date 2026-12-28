@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ขายหรือเก็บ: ไอเทมใน Ragnarok Landverse Classic</title>
+<meta name="description" content="ค้นชื่อไอเทมใน Ragnarok Landverse Classic (ROLC) แล้วรู้เลยว่าควรขายหรือเก็บ และต้องเก็บกี่ชิ้นสำหรับอาชีพของคุณ">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#d5dff0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141d38" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai+Looped:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>ขายหรือเก็บ</h1>
+  <p>ไอเทมใน Ragnarok Landverse Classic</p>
+</header>
+
+<div class="search">
+  <label class="hidden" for="q">ชื่อไอเทม</label>
+  <input id="q" type="search" placeholder="พิมพ์ชื่อไอเทม เช่น Trunk" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+</div>
+
+<div class="page">
+  <form class="choices" id="choices">
+    <fieldset id="lines"><legend>คุณเล่นสายไหน</legend></fieldset>
+    <details class="plans" id="plans">
+      <summary>สิ่งที่ยังต้องทำ <span id="plancount"></span></summary>
+      <p class="hint" id="planhint"></p>
+      <div class="ticks" id="ticks"></div>
+    </details>
+  </form>
+
+  <main>
+    <div class="filter" id="filter" role="group" aria-label="แสดงเฉพาะ"></div>
+    <p class="hidden" id="count" role="status"></p>
+    <ul class="items" id="items"></ul>
+    <p class="empty" id="empty" hidden></p>
+    <noscript><p class="empty">หน้านี้ต้องเปิด JavaScript จึงจะแสดงลิสต์ได้</p></noscript>
+  </main>
+</div>
+
+<footer>
+  <h2>ข้อมูลเชื่อได้แค่ไหน</h2>
+  <ul>
+    <li>ของเปลี่ยนอาชีพและสูตรคราฟต์มาจาก<a href="https://guide.rolc.maxion.gg/items/">ไกด์ทางการ</a>และ<a href="https://news.rolc.maxion.gg/rolc-crafting-system-guide/">ข่าวของเกม</a> จำนวนในสูตรคราฟต์เป็นของช่วงทดสอบ (CBT) และอาจเปลี่ยน</li>
+    <li>เควสสกิล สูตรตีอาวุธ และสูตรลูกธนู อ้างอิงจาก RO Classic ผ่าน <a href="https://rolcthai.com/guide/skill-quests/">rolcthai.com</a> และ rAthena</li>
+    <li>ที่ใช้ใน RO เดิมมาจากลิสต์ของผู้เล่นเกาหลีใน Inven ปี <a href="https://www.inven.co.kr/board/ro/1951/787">2011</a> และ <a href="https://www.inven.co.kr/board/ro/1952/337880">2024</a> ยังไม่ยืนยันว่ามีใน ROLC</li>
+    <li>ราคาที่ร้านรับซื้อและโอกาสดรอปเป็นค่าประมาณ ลิสต์นี้ไม่มีราคาที่ผู้เล่นซื้อขายกัน</li>
+    <li>ไม่รวมอุปกรณ์ การ์ด กล่อง ยาและอาหาร ยกเว้นชิ้นที่เควสต้องใช้</li>
+  </ul>
+  <p>ข้อมูลวันที่ 29 ธ.ค. 2026 หน้านี้ทำโดยผู้เล่น ไม่เกี่ยวข้องกับ Gravity หรือ Maxion รูปไอเทมมาจากไกด์ทางการ</p>
+</footer>
+
+<script src="items.js"></script>
+<script src="verdict.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
